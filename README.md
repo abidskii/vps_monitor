@@ -8,7 +8,10 @@ Needed an accessible way to monitor my vps while on the go. vps_monitor is the s
 
 
 
-https://github.com/user-attachments/assets/3b60ed2f-f4da-4388-b7c3-977ba2986fbe
+
+
+https://github.com/user-attachments/assets/9cceb04a-c3b2-4e8c-8bda-199614431b93
+
 
 
 
