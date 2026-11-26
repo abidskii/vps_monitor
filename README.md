@@ -1,7 +1,17 @@
 # vps_monitor
-A real-time server monitoring dashboard [vps_monitor](https://monitor.abid.ink/). Displays metrics such as live services, network stats, and historical cpu usage — self-hosted, self-built, and running in production on a DigitalOcean VPS using Linux.
+A real-time server monitoring dashboard vps_monitor. Displays metrics such as live services, network stats, and historical cpu usage — self-hosted, self-built, and running.
 ## Why 
 Needed an accessible way to monitor my vps while on the go. vps_monitor is the solution: a Python backend collecting system metrics displayed on a React dashboard over WebSockets, with historical data persisted in PostgreSQL.
+
+
+
+
+
+
+https://github.com/user-attachments/assets/3b60ed2f-f4da-4388-b7c3-977ba2986fbe
+
+
+
 ## Features
 - **Real-time metrics streaming** — CPU, disk, and network stats collected/served via Python(FastAPI) pushed to the frontend over WebSockets
 - **Historical data & retention** — save data to PostgreSQL to view historical patterns
